@@ -1,20 +1,20 @@
 {
-  "name": "hdrpy",
-  "package": "hdrpy",
-  "version": "1.0.0",
-  "title": "مكتبة hdrpy — مكتبة hdrpy للغة APL للغة APL",
-  "description": "مكتبة hdrpy للغة APL. كلمات عربية للغة APL تلف حزمة hdrpy.",
-  "entry": "hdrpy_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "hdrpy"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "hdrpy"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-hdrpy"
+ "name": "hdrpy",
+ "package": "hdrpy",
+ "version": "1.0.0",
+ "title": "مكتبة hdrpy للغة APL",
+ "description": "مكتبة hdrpy للغة APL. كلمات عربية للغة APL تلف حزمة hdrpy.",
+ "entry": "hdrpy_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "hdrpy"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "hdrpy"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-hdrpy"
 }
