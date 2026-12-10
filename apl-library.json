@@ -3,7 +3,7 @@
  "package": "hdrpy",
  "version": "1.0.0",
  "title": "مكتبة hdrpy للغة APL",
- "description": "مكتبة hdrpy للغة APL. كلمات عربية للغة APL تلف حزمة hdrpy.",
+ "description": "هستوغرامات عالية الدقة بأسماء عربية: حساب الدلاء والتكرار عليها.",
  "entry": "hdrpy_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
